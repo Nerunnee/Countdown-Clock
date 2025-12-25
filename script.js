@@ -3,12 +3,11 @@ const numbers = document.querySelectorAll(".deadline__format h4");
 
 const today = new Date();
 
-const futureDate = new Date("2026-01-01");
-
+const futureDate = new Date("December 31, 2025 12:00:00 AM");
 const futureTime = futureDate.getTime();
 
 const differentDay = () => {
-  const todayTime = today.getTime();
+  const todayTime = new Date().getTime();
   const diff = futureTime - todayTime;
 
   const oneDay = 1000 * 60 * 60 * 24;
@@ -30,13 +29,15 @@ const differentDay = () => {
     return number;
   };
 
-  numbers.forEach(
-    (number, index) => (number.innerHTML = format(values[index]))
-  );
+  numbers.forEach((item, index) => (item.innerHTML = format(values[index])));
 
   if (diff < 0) {
     clearInterval(countdown);
-    deadline.innerHTML = `<h4 class="end">HAPPY NEW YEAR</h4>`;
+    deadline.innerHTML = `
+      <div class="deadline__header">
+        <h1>HAPPY NEW YEAR</h1>
+        <h1>2026</h1>
+      </div>`;
   }
 };
 
