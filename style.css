@@ -110,9 +110,9 @@ h1 {
 
 .deadline {
   width: 1000px;
-  height: 100vh;
+  min-height: 100vh;
   background-image: url(./img/download.png);
-  background-position: center;
+  background-position: center bottom;
   background-size: cover;
   display: flex;
   flex-direction: column;
