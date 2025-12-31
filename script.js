@@ -3,7 +3,7 @@ const numbers = document.querySelectorAll(".deadline__format h4");
 
 const today = new Date();
 
-const futureDate = new Date("January 1, 2025 12:00:00 AM");
+const futureDate = new Date("January 1, 2026 12:00:00 AM");
 const futureTime = futureDate.getTime();
 
 const differentDay = () => {
